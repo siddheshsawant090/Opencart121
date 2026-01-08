@@ -1,0 +1,271 @@
+13:00:23.644 [main] INFO  testCases.TC003_LoginDDT -***** Starting TC_003_LoginDDT *****
+13:00:26.122 [main] INFO  testCases.TC003_LoginDDT -***** FInished TC_003_LoginDDT *****
+13:00:26.126 [main] INFO  testCases.TC003_LoginDDT -***** Starting TC_003_LoginDDT *****
+13:00:28.009 [main] INFO  testCases.TC003_LoginDDT -***** Starting TC_003_LoginDDT *****
+13:00:29.956 [main] INFO  testCases.TC003_LoginDDT -***** Starting TC_003_LoginDDT *****
+13:00:40.570 [main] INFO  testCases.TC003_LoginDDT -***** FInished TC_003_LoginDDT *****
+13:00:40.573 [main] INFO  testCases.TC003_LoginDDT -***** Starting TC_003_LoginDDT *****
+13:00:42.531 [main] INFO  testCases.TC003_LoginDDT -***** FInished TC_003_LoginDDT *****
+12:51:29.209 [main] DEBUG org.testng.TestNG -suiteXmlPath: "G:\software Testing\ECLIPSE_2025\Opencart121\master.xml"
+12:51:29.636 [main] INFO  org.testng.internal.Utils -[TestNG] Running:
+  G:\software Testing\ECLIPSE_2025\Opencart121\master.xml
+
+12:51:30.856 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+12:51:30.858 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:51:30.860 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+12:51:31.331 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory -using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+12:51:31.498 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+12:51:31.509 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:51:31.517 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+12:51:31.537 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory -using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+12:51:31.555 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+12:51:31.557 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:51:31.558 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+12:51:31.573 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory -using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+12:51:31.595 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+12:51:31.599 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:51:31.600 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+12:51:31.612 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory -using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+12:51:31.626 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+12:51:31.628 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:51:31.629 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+12:51:31.641 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory -using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+12:51:31.656 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+12:51:31.657 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:51:31.659 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+12:51:31.673 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory -using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+12:51:31.689 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+12:51:31.690 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:51:31.691 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+12:51:31.705 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory -using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+12:51:31.727 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+12:51:31.728 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:51:31.730 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+12:51:31.755 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory -using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+12:51:31.773 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+12:51:31.775 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:51:31.776 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+12:51:31.786 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory -using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+12:51:31.802 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+12:51:31.804 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:51:31.805 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+12:51:31.818 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory -using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+12:51:31.829 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+12:51:31.831 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:51:31.833 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+12:51:31.845 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory -using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+12:51:31.861 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+12:51:31.861 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:51:31.864 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+12:51:31.873 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory -using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+12:51:31.888 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+12:51:31.890 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:51:31.892 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+12:51:31.908 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory -using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+12:51:31.925 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+12:51:31.927 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:51:31.928 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+12:51:31.938 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory -using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+12:51:31.949 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+12:51:31.950 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:51:31.951 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+12:51:31.965 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory -using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+12:51:31.984 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+12:51:31.985 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:51:31.986 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+12:51:31.994 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory -using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+12:51:32.007 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+12:51:32.008 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:51:32.009 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+12:51:32.016 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory -using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+12:58:26.277 [main] DEBUG org.testng.TestNG -suiteXmlPath: "G:\software Testing\ECLIPSE_2025\Opencart121\master.xml"
+12:58:26.594 [main] INFO  org.testng.internal.Utils -[TestNG] Running:
+  G:\software Testing\ECLIPSE_2025\Opencart121\master.xml
+
+12:58:27.502 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+12:58:27.505 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:58:27.507 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+12:58:27.917 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory -using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+12:58:28.014 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+12:58:28.015 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:58:28.017 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+12:58:28.034 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory -using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+12:58:28.051 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+12:58:28.053 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:58:28.054 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+12:58:28.068 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory -using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+12:58:28.093 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+12:58:28.095 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:58:28.096 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+12:58:28.109 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory -using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+12:58:28.124 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+12:58:28.125 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:58:28.126 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+12:58:28.138 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory -using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+12:58:28.151 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+12:58:28.152 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:58:28.154 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+12:58:28.165 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory -using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+12:58:28.179 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+12:58:28.180 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:58:28.181 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+12:58:28.192 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory -using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+12:58:28.206 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+12:58:28.208 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:58:28.209 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+12:58:28.218 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory -using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+12:58:28.233 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+12:58:28.234 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:58:28.236 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+12:58:28.245 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory -using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+12:58:28.258 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+12:58:28.259 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:58:28.260 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+12:58:28.271 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory -using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+12:58:28.283 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+12:58:28.284 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:58:28.285 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+12:58:28.295 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory -using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+12:58:28.308 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+12:58:28.308 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:58:28.310 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+12:58:28.319 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory -using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+12:58:28.330 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+12:58:28.332 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:58:28.332 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+12:58:28.341 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory -using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+12:58:28.354 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+12:58:28.355 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:58:28.356 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+12:58:28.369 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory -using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+12:58:28.380 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+12:58:28.381 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:58:28.382 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+12:58:28.391 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory -using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+12:58:28.402 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+12:58:28.403 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:58:28.404 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+12:58:28.412 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory -using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+12:58:28.422 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/_rels/workbook.xml.rels
+12:58:28.423 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:58:28.423 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -Parsing relationship: /_rels/.rels
+12:58:28.432 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory -using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+12:59:07.781 [main] DEBUG org.testng.TestNG -suiteXmlPath: "G:\software Testing\ECLIPSE_2025\Opencart121\master.xml"
+12:59:08.106 [main] INFO  org.testng.internal.Utils -[TestNG] Running:
+  G:\software Testing\ECLIPSE_2025\Opencart121\master.xml
+
+13:12:33.479 [main] DEBUG org.testng.TestNG -suiteXmlPath: "G:\software Testing\ECLIPSE_2025\Opencart121\master.xml"
+13:12:33.798 [main] INFO  org.testng.internal.Utils -[TestNG] Running:
+  G:\software Testing\ECLIPSE_2025\Opencart121\master.xml
+
+13:12:47.394 [main] INFO  testCases.TC001_AccountRegistrationTest -**** Starting TC01_AccountRegestrationTest****
+13:12:47.395 [main] DEBUG testCases.TC001_AccountRegistrationTest -This is a debug log message
+13:12:47.570 [main] INFO  testCases.TC001_AccountRegistrationTest -Clicked on MyAccount link
+13:12:48.581 [main] INFO  testCases.TC001_AccountRegistrationTest -Clicked on Register link
+13:12:48.583 [main] INFO  testCases.TC001_AccountRegistrationTest -Providing customer details....
+13:12:50.613 [main] INFO  testCases.TC001_AccountRegistrationTest -Validating expected message
+13:12:50.662 [main] ERROR testCases.TC001_AccountRegistrationTest -Test failed
+13:12:50.663 [main] DEBUG testCases.TC001_AccountRegistrationTest -debug logs..
+13:12:50.671 [main] INFO  testCases.TC001_AccountRegistrationTest -****Finished TC001_AccountRegistrationTest****
+13:17:39.497 [main] DEBUG org.testng.TestNG -suiteXmlPath: "G:\software Testing\ECLIPSE_2025\Opencart121\master.xml"
+13:17:39.951 [main] INFO  org.testng.internal.Utils -[TestNG] Running:
+  G:\software Testing\ECLIPSE_2025\Opencart121\master.xml
+
+13:17:44.125 [main] INFO  testCases.TC001_AccountRegistrationTest -**** Starting TC01_AccountRegestrationTest****
+13:17:44.125 [main] DEBUG testCases.TC001_AccountRegistrationTest -This is a debug log message
+13:17:44.905 [main] INFO  testCases.TC001_AccountRegistrationTest -Clicked on MyAccount link
+13:17:45.927 [main] INFO  testCases.TC001_AccountRegistrationTest -Clicked on Register link
+13:17:45.931 [main] INFO  testCases.TC001_AccountRegistrationTest -Providing customer details....
+13:17:49.215 [main] INFO  testCases.TC001_AccountRegistrationTest -Validating expected message
+13:17:49.267 [main] ERROR testCases.TC001_AccountRegistrationTest -Test failed
+13:17:49.267 [main] DEBUG testCases.TC001_AccountRegistrationTest -debug logs..
+13:17:49.276 [main] INFO  testCases.TC001_AccountRegistrationTest -****Finished TC001_AccountRegistrationTest****
+13:18:20.659 [main] DEBUG org.testng.TestNG -suiteXmlPath: "G:\software Testing\ECLIPSE_2025\Opencart121\master.xml"
+13:18:21.104 [main] INFO  org.testng.internal.Utils -[TestNG] Running:
+  G:\software Testing\ECLIPSE_2025\Opencart121\master.xml
+
+13:18:27.906 [main] INFO  testCases.TC001_AccountRegistrationTest -**** Starting TC01_AccountRegestrationTest****
+13:18:27.906 [main] DEBUG testCases.TC001_AccountRegistrationTest -This is a debug log message
+13:18:28.170 [main] INFO  testCases.TC001_AccountRegistrationTest -Clicked on MyAccount link
+13:18:29.317 [main] INFO  testCases.TC001_AccountRegistrationTest -Clicked on Register link
+13:18:29.321 [main] INFO  testCases.TC001_AccountRegistrationTest -Providing customer details....
+13:18:32.103 [main] INFO  testCases.TC001_AccountRegistrationTest -Validating expected message
+13:18:32.164 [main] ERROR testCases.TC001_AccountRegistrationTest -Test failed
+13:18:32.164 [main] DEBUG testCases.TC001_AccountRegistrationTest -debug logs..
+13:18:32.174 [main] INFO  testCases.TC001_AccountRegistrationTest -****Finished TC001_AccountRegistrationTest****
+19:27:25.475 [main] DEBUG org.testng.TestNG -suiteXmlPath: "G:\software Testing\ECLIPSE_2025\Opencart121\master.xml"
+19:27:25.800 [main] INFO  org.testng.internal.Utils -[TestNG] Running:
+  G:\software Testing\ECLIPSE_2025\Opencart121\master.xml
+
+19:27:33.352 [main] INFO  testCases.TC001_AccountRegistrationTest -**** Starting TC01_AccountRegestrationTest****
+19:27:33.352 [main] DEBUG testCases.TC001_AccountRegistrationTest -This is a debug log message
+19:27:33.517 [main] INFO  testCases.TC001_AccountRegistrationTest -Clicked on MyAccount link
+19:27:34.523 [main] INFO  testCases.TC001_AccountRegistrationTest -Clicked on Register link
+19:27:34.530 [main] INFO  testCases.TC001_AccountRegistrationTest -Providing customer details....
+19:27:36.513 [main] INFO  testCases.TC001_AccountRegistrationTest -Validating expected message
+19:27:36.570 [main] ERROR testCases.TC001_AccountRegistrationTest -Test failed
+19:27:36.570 [main] DEBUG testCases.TC001_AccountRegistrationTest -debug logs..
+19:27:36.578 [main] INFO  testCases.TC001_AccountRegistrationTest -****Finished TC001_AccountRegistrationTest****
+21:02:01.443 [main] DEBUG org.testng.TestNG -suiteXmlPath: "G:\software Testing\ECLIPSE_2025\Opencart121\crossbrowsertesting.xml"
+21:02:01.771 [main] INFO  org.testng.internal.Utils -[TestNG] Running:
+  G:\software Testing\ECLIPSE_2025\Opencart121\crossbrowsertesting.xml
+
+21:02:13.819 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest -**** Starting TC01_AccountRegestrationTest****
+21:02:13.820 [TestNG-tests-2] DEBUG testCases.TC001_AccountRegistrationTest -This is a debug log message
+21:02:14.040 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest -Clicked on MyAccount link
+21:02:14.728 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest -**** Starting TC01_AccountRegestrationTest****
+21:02:14.729 [TestNG-tests-3] DEBUG testCases.TC001_AccountRegistrationTest -This is a debug log message
+21:02:14.976 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest -Clicked on MyAccount link
+21:02:15.133 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest -**** Starting TC01_AccountRegestrationTest****
+21:02:15.133 [TestNG-tests-1] DEBUG testCases.TC001_AccountRegistrationTest -This is a debug log message
+21:02:15.304 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest -Clicked on Register link
+21:02:15.307 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest -Providing customer details....
+21:02:15.881 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest -Clicked on MyAccount link
+21:02:16.078 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest -Clicked on Register link
+21:02:16.079 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest -Providing customer details....
+21:02:17.657 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest -Clicked on Register link
+21:02:17.658 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest -Providing customer details....
+21:02:21.767 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest -Validating expected message
+21:02:23.232 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest -Validating expected message
+21:02:23.326 [TestNG-tests-1] ERROR testCases.TC001_AccountRegistrationTest -Test failed
+21:02:23.327 [TestNG-tests-1] DEBUG testCases.TC001_AccountRegistrationTest -debug logs..
+21:02:23.342 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest -****Finished TC001_AccountRegistrationTest****
+21:02:23.369 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest -Validating expected message
+21:02:23.433 [TestNG-tests-3] ERROR testCases.TC001_AccountRegistrationTest -Test failed
+21:02:23.433 [TestNG-tests-3] DEBUG testCases.TC001_AccountRegistrationTest -debug logs..
+21:02:23.433 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest -****Finished TC001_AccountRegistrationTest****
+21:02:23.455 [TestNG-tests-2] ERROR testCases.TC001_AccountRegistrationTest -Test failed
+21:02:23.455 [TestNG-tests-2] DEBUG testCases.TC001_AccountRegistrationTest -debug logs..
+21:02:23.455 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest -****Finished TC001_AccountRegistrationTest****
+21:08:39.611 [main] DEBUG org.testng.TestNG -suiteXmlPath: "G:\software Testing\ECLIPSE_2025\Opencart121\crossbrowsertesting.xml"
+21:08:39.972 [main] INFO  org.testng.internal.Utils -[TestNG] Running:
+  G:\software Testing\ECLIPSE_2025\Opencart121\crossbrowsertesting.xml
+
+21:08:46.139 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest -**** Starting TC01_AccountRegestrationTest****
+21:08:46.141 [TestNG-tests-1] DEBUG testCases.TC001_AccountRegistrationTest -This is a debug log message
+21:08:46.368 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest -Clicked on MyAccount link
+21:08:47.489 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest -Clicked on Register link
+21:08:47.492 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest -Providing customer details....
+21:08:49.326 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest -**** Starting TC01_AccountRegestrationTest****
+21:08:49.327 [TestNG-tests-2] DEBUG testCases.TC001_AccountRegistrationTest -This is a debug log message
+21:08:49.465 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest -Validating expected message
+21:08:49.530 [TestNG-tests-1] ERROR testCases.TC001_AccountRegistrationTest -Test failed
+21:08:49.530 [TestNG-tests-1] DEBUG testCases.TC001_AccountRegistrationTest -debug logs..
+21:08:49.545 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest -****Finished TC001_AccountRegistrationTest****
+21:08:49.564 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest -Clicked on MyAccount link
+21:08:49.971 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest -**** Starting TC01_AccountRegestrationTest****
+21:08:49.971 [TestNG-tests-3] DEBUG testCases.TC001_AccountRegistrationTest -This is a debug log message
+21:08:50.092 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest -Clicked on MyAccount link
+21:08:50.758 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest -Clicked on Register link
+21:08:50.758 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest -Providing customer details....
+21:08:51.529 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest -Clicked on Register link
+21:08:51.530 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest -Providing customer details....
+21:08:52.239 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest -Validating expected message
+21:08:52.265 [TestNG-tests-3] ERROR testCases.TC001_AccountRegistrationTest -Test failed
+21:08:52.265 [TestNG-tests-3] DEBUG testCases.TC001_AccountRegistrationTest -debug logs..
+21:08:52.265 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest -****Finished TC001_AccountRegistrationTest****
+21:08:53.367 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest -Validating expected message
+21:08:53.401 [TestNG-tests-2] ERROR testCases.TC001_AccountRegistrationTest -Test failed
+21:08:53.401 [TestNG-tests-2] DEBUG testCases.TC001_AccountRegistrationTest -debug logs..
+21:08:53.401 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest -****Finished TC001_AccountRegistrationTest****
+15:11:28.841 [main] DEBUG org.testng.TestNG -suiteXmlPath: "G:\software Testing\ECLIPSE_2025\Opencart121\grid-docker.xml"

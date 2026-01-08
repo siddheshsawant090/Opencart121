@@ -1,0 +1,35 @@
+<?xml version ="1.1" encoding="UTF-8"?>
+
+<Configuration status="INFO">
+	<Properties>
+		<Property name="basepath">./logs</Property>
+		 <!-- basepath means variable, you can change but use same variable name at other positions,
+		 ./logs means current location-->
+		<!-- <Property name="log-pattern">%d{yyyy-MM-dd HH:mm:ss} %-5p %c{1}:%L - %m%n</Property>-->
+	</Properties>
+	
+	
+	<Appenders>
+	<!--Appenders means where  to generate logs. console or file -->
+			<!-- <AppenderRef ref="Console"/> -->
+		<Console name="Console" target="SYSTEM_OUT">
+			<PatternLayout pattern="%d{HH:mm:ss.SSS} [%t] %-5level %logger{36} -%msg%n"/>
+		</Console>
+		
+		
+		<RollingFile name="File" fileName="${basepath}/automation.log" filePattern="${basepath}/automation-%d{yyyy-MM-dd}.log">
+			<PatternLayout pattern="%d{HH:mm:ss.SSS} [%t] %-5level %logger{36} -%msg%n"/>
+			<SizeBasedTriggeringPolicy size="50000" />
+		</RollingFile>
+		
+	</Appenders>
+	
+	
+	<Loggers>
+	<!--logger means what type of logs generate.( log levels ALL < TRACE < DEBUG < INFO < WARN < ERROR < FATAL < OFF )-->
+		<Root level="debug"><!--here you can use multiple log levels ALL < TRACE < DEBUG < INFO < WARN < ERROR < FATAL < OFF -->
+			<!-- <AppenderRef ref="Console"/> -->
+			<AppenderRef ref="File"/>
+		</Root>
+	</Loggers>
+</Configuration>
